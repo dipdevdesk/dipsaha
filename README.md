@@ -1,49 +1,26 @@
-# Dip / Dev — Personal Portfolio
+# Personal Portfolio Website
 
-A responsive, light editorial-style portfolio with warm ivory surfaces, soft sage and terracotta accents, organic curves and compact layouts built with plain HTML, CSS and JavaScript. No framework or build step is required.
+A responsive, content-first personal portfolio starter. It includes Home, About, Services and Contact sections, a mobile navigation menu, smooth anchor scrolling, subtle scroll reveals and rounded visual styling.
 
-## Run locally
+## Run it
 1. Extract the ZIP.
-2. Open `index.html` in a browser, or use VS Code Live Server for a local server.
-3. Edit the content and links before publishing.
+2. Open `index.html` in a browser. No build tools are required.
+3. For local development, you can also use VS Code's Live Server extension.
 
-## Project structure
-```text
-atelier-portfolio/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-└── README.md
-```
+## Personalise it before publishing
+- Replace `Your Name` with your name throughout `index.html`.
+- Add your real portrait as `assets/profile.jpg` (preferably a clear, high-resolution image). Then change the image source in `index.html` from `assets/profile-photo-placeholder.svg` to `assets/profile.jpg`.
+- Replace the sample introduction, About text, focus, interests and location.
+- Edit the three service items so they accurately describe what you offer.
+- Replace the email address and social profile links. Remove any social link you do not use.
+- Update the page title and meta description in the `<head>`.
 
-## Important customisations before publishing
-Search and replace these placeholders:
-- `Dip` / `DIP/DEV`: your preferred public name or brand.
-- `hello@example.com`: your real professional email (replace in both `index.html` and `js/main.js`).
-- `https://github.com/` and `https://www.linkedin.com/`: your real profile URLs.
-- Profile image placeholder: replace the `.profile-placeholder` element in `index.html` with an `<img>` and style it in `css/style.css`.
-- Sample projects: all three current entries are explicitly marked as illustrative concepts. Replace visuals, descriptions, technologies, case-study text and links with your own verified work. Do not present sample concepts as client work.
-- Journey timeline: add only milestones, courses and qualifications you have actually completed.
+## Design and motion
+The site uses a warm neutral canvas, dark text, a muted green accent, rounded section containers and a curved portrait frame. Scrolling uses native smooth scrolling; section content gently reveals as it enters the viewport. Motion is reduced automatically for visitors who request reduced motion in their device settings.
 
-## Functionality
-- Sticky responsive navigation and mobile menu.
-- Smooth anchor navigation.
-- Scroll reveal using IntersectionObserver, with reduced-motion support.
-- Project category filters.
-- Accessible native dialog for project case studies.
-- Contact form validation and `mailto:` message preparation.
+## Master prompt
+Create a professional, responsive personal portfolio website for an individual. Prioritise the person's real information and clarity over visual decoration. Include only four primary sections: Home, About, Services and Contact. The Home section must prominently feature the person's supplied portrait; the portrait has a black background, so use a surrounding palette and image treatment that complements it without hiding or heavily altering the photo. Make the name, professional role, concise introduction and primary contact action immediately visible.
 
-## Contact form note
-The form does not send data to a server or store submissions. It validates the fields and opens the visitor's default email application. For production enquiries, connect a backend or form service and update the form handling in `js/main.js`.
+Use a restrained, professional visual system with a curved design language: rounded section containers, soft organic curves, rounded buttons and a curved portrait frame. Avoid sharp rectangular corners, excessive cards, ornamental clutter, oversized empty gaps and unnecessary sections. Keep every important piece of content readable and easy to find. The About section should explain the person's background, interests and strengths. Services should list only services the person genuinely provides. Contact should provide a clear email action and relevant social links.
 
-## Deployment
-This is a static website. It can be deployed to Netlify, GitHub Pages or a standard static hosting provider. Upload the contents of this folder (not the ZIP itself) as the site root.
-
-## Accessibility and performance
-- Semantic landmarks and labels.
-- Keyboard-operable menu, filters and project dialog.
-- Visible focus styles and skip link.
-- `prefers-reduced-motion` support.
-- No external JavaScript libraries. Google Fonts are loaded remotely; system fallbacks are defined.
+Make the complete page feel exceptionally smooth: native smooth scrolling, gentle section reveal transitions, subtle hover feedback and fluid mobile navigation. Motion must feel natural and restrained rather than flashy or distracting. Respect reduced-motion accessibility preferences. Ensure responsive behaviour, readable typography, accessible contrast, semantic HTML and a clear mobile layout. Do not invent credentials, experience, client names, testimonials, metrics or contact details; use clearly marked editable placeholders wherever information is missing.
